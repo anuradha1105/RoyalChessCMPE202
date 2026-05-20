@@ -49,8 +49,11 @@ CMakeLists.txt
 ```
 
 ## Screenshots
+<img width="643" height="475" alt="image" src="https://github.com/user-attachments/assets/122cc991-e9bf-4ee6-a58f-7d1c49857150" />
+<img width="646" height="481" alt="image" src="https://github.com/user-attachments/assets/74b19870-26bd-449b-8652-7530b60687df" />
+<img width="642" height="476" alt="image" src="https://github.com/user-attachments/assets/84d1a3f6-387e-419d-9700-5ac8f74c91ad" />
+<img width="648" height="484" alt="image" src="https://github.com/user-attachments/assets/e24ba3da-5e70-49e3-bb80-f39ebc886e67" />
 
-(Add your screenshots here)
 
 ## Report
 See:
