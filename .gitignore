@@ -1,0 +1,24 @@
+# Build folders
+build/
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qtc_clangd
+
+# macOS
+.DS_Store
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Executables
+RoyalChess
+*.app
+
+# VSCode
+.vscode/
